@@ -82,7 +82,6 @@
         created-time: uint
     }
 )
-
 ;; Insurance claims
 (define-map claims
     (string-ascii 64) ;; claim-id
