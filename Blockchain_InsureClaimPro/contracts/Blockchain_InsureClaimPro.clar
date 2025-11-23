@@ -215,7 +215,6 @@
 )
 
 ;; Public functions
-
 ;; Register insurance company
 (define-public (register-insurer
     (insurer principal)
