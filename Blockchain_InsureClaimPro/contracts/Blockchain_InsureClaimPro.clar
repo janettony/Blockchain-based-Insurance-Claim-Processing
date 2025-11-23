@@ -139,7 +139,6 @@
         period-end: uint
     }
 )
-
 ;; Premium payment counter
 (define-map premium-counter
     {holder: principal, policy-id: (string-ascii 64)}
