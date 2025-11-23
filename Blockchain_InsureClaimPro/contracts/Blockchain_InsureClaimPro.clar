@@ -453,7 +453,6 @@
         (ok true)
     )
 )
-
 ;; Record premium payment
 (define-public (record-premium-payment
     (policy-id (string-ascii 64))
