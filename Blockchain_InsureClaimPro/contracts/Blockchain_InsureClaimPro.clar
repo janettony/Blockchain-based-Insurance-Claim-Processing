@@ -261,7 +261,6 @@
         }))
     )
 )
-
 ;; Create insurance policy
 (define-public (create-policy
     (holder principal)
