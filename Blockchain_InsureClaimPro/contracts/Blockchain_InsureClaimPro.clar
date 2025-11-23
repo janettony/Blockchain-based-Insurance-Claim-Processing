@@ -389,7 +389,6 @@
         })))
     )
 )
-
 ;; Approve claim (multi-signature support)
 (define-public (approve-claim
     (claim-id (string-ascii 64))
