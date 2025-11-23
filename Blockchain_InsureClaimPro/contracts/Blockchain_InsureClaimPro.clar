@@ -417,7 +417,6 @@
         (ok (+ current-approvals u1))
     )
 )
-
 ;; Process payment for approved claim
 (define-public (process-payment
     (claim-id (string-ascii 64))
