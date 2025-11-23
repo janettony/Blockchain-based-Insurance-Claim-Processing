@@ -518,7 +518,6 @@
         (ok (map-set fraud-flags claim-id (merge fraud-data {flagged: false})))
     )
 )
-
 ;; Get claim details with payment info
 (define-read-only (get-claim-full-details (claim-id (string-ascii 64)))
     (let
