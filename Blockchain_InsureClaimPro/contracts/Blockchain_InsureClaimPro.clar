@@ -483,7 +483,6 @@
         (ok current-count)
     )
 )
-
 ;; Flag claim for fraud investigation
 (define-public (flag-fraud
     (claim-id (string-ascii 64))
